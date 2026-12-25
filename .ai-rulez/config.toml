@@ -1,4 +1,3 @@
-
 version = "5.0"
 name = 'Paddle2ONNX'
 description = 'Convert PaddlePaddle models to ONNX format'

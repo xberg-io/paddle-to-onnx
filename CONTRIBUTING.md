@@ -21,13 +21,13 @@ This will setup the dependencies, and pre-commit hooks via `poly`.
 
 ## Quick reference
 
-| Command              | What it does                      |
-| -------------------- | --------------------------------- |
-| `mise run setup`     | Install dependencies (idempotent) |
-| `mise run build`     | Build the package                 |
-| `mise run test`      | Run the test suite                |
-| `mise run lint`      | Run linters                       |
-| `mise run format`    | Format code                       |
+| Command           | What it does                      |
+| ----------------- | --------------------------------- |
+| `mise run setup`  | Install dependencies (idempotent) |
+| `mise run build`  | Build the package                 |
+| `mise run test`   | Run the test suite                |
+| `mise run lint`   | Run linters                       |
+| `mise run format` | Format code                       |
 
 ## What to keep in mind
 

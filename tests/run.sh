@@ -31,15 +31,15 @@ $PY_CMD -m pip install paddlepaddle -i https://www.paddlepaddle.org.cn/packages/
 export ENABLE_DEV=ON
 echo "============ failed cases =============" >>result.txt
 for file in ${cases}; do
-	echo "${file}"
-	if [[ ${ignore} =~ ${file##*/} ]]; then
-		echo "skipping ${file##*/}"
-	else
-		if ! $PY_CMD -m pytest "${file}"; then
-			echo "${file}" >>result.txt
-			bug=$((bug + 1))
-		fi
-	fi
+  echo "${file}"
+  if [[ ${ignore} =~ ${file##*/} ]]; then
+    echo "skipping ${file##*/}"
+  else
+    if ! $PY_CMD -m pytest "${file}"; then
+      echo "${file}" >>result.txt
+      bug=$((bug + 1))
+    fi
+  fi
 done
 
 echo "total bugs: ${bug}" >>result.txt
