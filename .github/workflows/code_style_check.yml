@@ -17,7 +17,7 @@ jobs:
       - name: Install Python and poly
         uses: xberg-io/actions/setup-mise@v1
         with:
-          install-args: python github:Goldziher/poly
+          install-args: python github:polylint/polylint
 
       - name: Format check
         run: poly fmt .
